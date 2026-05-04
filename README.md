@@ -111,7 +111,6 @@ KeepMonitorAlive/
 ├─ autoit/
 │  ├─ KeepMonitorAlive.au3
 │  └─ bot.ico
-├─ Think.md
 └─ README.md
 ```
 
@@ -152,4 +151,3 @@ KeepMonitorAlive/
 不同環境可能會有不同效果，例如 VDI、Citrix、遠端桌面、受管電腦或特殊端點控管環境。
 
 使用者需自行確認使用方式符合所在組織的規範。
-
